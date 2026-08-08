@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/master.swiftdeps"
+  },
+  "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.derived/runner.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/runner.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/runner.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/runner.swiftdeps"
+  }
+}

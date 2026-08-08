@@ -1,0 +1,812 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.xctest",
+      "packagePath" : "/home/user/niko-ios",
+      "productName" : "NHCKitPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+    "NHCKitPackageDiscoveredTests"
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.NHCKit-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/sources",
+      "importPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/JWT.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/NHCLight.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCMessages.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCPropertyList.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Session/NHCControllerSession.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Store/NHCSharedStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTPacket.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTSession.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/swift-version--537192CB2F25288A.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NHCKit",
+      "moduleOutputPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKit.swiftmodule",
+      "objects" : [
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/JWT.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCLight.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCMessages.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCPropertyList.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCControllerSession.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCSharedStore.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTPacket.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTSession.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "niko_ios",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/JWT.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCLight.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCMessages.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCPropertyList.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCControllerSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCSharedStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTPacket.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKit.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/JWT.swift",
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/NHCLight.swift",
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCMessages.swift",
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCPropertyList.swift",
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Session/NHCControllerSession.swift",
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Store/NHCSharedStore.swift",
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTPacket.swift",
+        "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTSession.swift"
+      ],
+      "tempsPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NHCKitPackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/sources",
+      "importPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/NHCKitTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/all-discovered-tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/swift-version--537192CB2F25288A.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NHCKitPackageDiscoveredTests",
+      "moduleOutputPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitPackageDiscoveredTests.swiftmodule",
+      "objects" : [
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/NHCKitTests.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/all-discovered-tests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "niko_ios",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/NHCKitTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/all-discovered-tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitPackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/NHCKitTests.swift",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/all-discovered-tests.swift"
+      ],
+      "tempsPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NHCKitPackageTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/sources",
+      "importPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/swift-version--537192CB2F25288A.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitPackageDiscoveredTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NHCKitPackageTests",
+      "moduleOutputPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitPackageTests.swiftmodule",
+      "objects" : [
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "niko_ios",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NHCKitTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/sources",
+      "importPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/MQTTPacketTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/ProtocolTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/swift-version--537192CB2F25288A.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NHCKitTests",
+      "moduleOutputPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitTests.swiftmodule",
+      "objects" : [
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests.swift.o",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "niko_ios",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/MQTTPacketTests.swift",
+        "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/ProtocolTests.swift"
+      ],
+      "tempsPath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "NHCKit" : [
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "NHCKit",
+      "-package-name",
+      "niko_ios",
+      "-incremental",
+      "-c",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/JWT.swift",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/NHCLight.swift",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCMessages.swift",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCPropertyList.swift",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Session/NHCControllerSession.swift",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Store/NHCSharedStore.swift",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTPacket.swift",
+      "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTSession.swift",
+      "-I",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "niko_ios",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ],
+    "NHCKitPackageDiscoveredTests" : [
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "NHCKitPackageDiscoveredTests",
+      "-package-name",
+      "niko_ios",
+      "-incremental",
+      "-c",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/NHCKitTests.swift",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/all-discovered-tests.swift",
+      "-I",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "niko_ios",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ],
+    "NHCKitPackageTests" : [
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "NHCKitPackageTests",
+      "-package-name",
+      "niko_ios",
+      "-incremental",
+      "-c",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.derived/runner.swift",
+      "-I",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "niko_ios",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ],
+    "NHCKitTests" : [
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "NHCKitTests",
+      "-package-name",
+      "niko_ios",
+      "-incremental",
+      "-c",
+      "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/MQTTPacketTests.swift",
+      "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/ProtocolTests.swift",
+      "-I",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "niko_ios",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "NHCKit" : [
+
+    ],
+    "NHCKitPackageDiscoveredTests" : [
+      "NHCKitTests",
+      "NHCKit"
+    ],
+    "NHCKitPackageTests" : [
+      "NHCKitPackageDiscoveredTests",
+      "NHCKitTests",
+      "NHCKit"
+    ],
+    "NHCKitTests" : [
+      "NHCKit"
+    ]
+  },
+  "testDiscoveryCommands" : {
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/all-discovered-tests.swift" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests.swift.o"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/NHCKitTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/all-discovered-tests.swift"
+        }
+      ]
+    }
+  },
+  "testEntryPointCommands" : {
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.derived/runner.swift" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/Modules/NHCKitPackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "writeCommands" : {
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/JWT.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/NHCLight.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCMessages.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCPropertyList.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Session/NHCControllerSession.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Store/NHCSharedStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTPacket.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTSession.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/sources"
+    },
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/NHCKitTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.derived/all-discovered-tests.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/sources"
+    },
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/sources"
+    },
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/JWT.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTPacket.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCControllerSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCKit.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCLight.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCMessages.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCPropertyList.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCSharedStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/NHCKitPackageDiscoveredTests.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/NHCKitTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageDiscoveredTests.build/all-discovered-tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/NHCKitPackageTests.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/NHCKitTests.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitPackageTests.product/Objects.LinkFileList"
+    },
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/MQTTPacketTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/ProtocolTests.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/sources"
+    },
+    "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/swift-version--537192CB2F25288A.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/tmp/claude-0/-home-user-niko-ios/0b409e34-7f88-587d-ba04-ffc0b794d8b7/scratchpad/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/swift-version--537192CB2F25288A.txt"
+    }
+  }
+}

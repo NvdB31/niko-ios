@@ -1,0 +1,53 @@
+{
+  "": {
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/master.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/JWT.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/JWT.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/JWT.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/JWT~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/JWT.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/NHCLight.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCLight.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCLight.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCLight~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCLight.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCMessages.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCMessages.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCMessages.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCMessages~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCMessages.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCPropertyList.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCPropertyList.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCPropertyList.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCPropertyList~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCPropertyList.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Session/NHCControllerSession.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCControllerSession.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCControllerSession.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCControllerSession~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCControllerSession.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Store/NHCSharedStore.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCSharedStore.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCSharedStore.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCSharedStore~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/NHCSharedStore.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTPacket.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTPacket.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTPacket.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTPacket~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTPacket.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTSession.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTSession.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTSession.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTSession~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKit.build/MQTTSession.swiftdeps"
+  }
+}

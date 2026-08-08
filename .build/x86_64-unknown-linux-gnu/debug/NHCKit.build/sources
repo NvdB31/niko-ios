@@ -1,0 +1,8 @@
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/JWT.swift
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Models/NHCLight.swift
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCMessages.swift
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Protocol/NHCPropertyList.swift
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Session/NHCControllerSession.swift
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Store/NHCSharedStore.swift
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTPacket.swift
+/home/user/niko-ios/NHCKit/Sources/NHCKit/Transport/MQTTSession.swift

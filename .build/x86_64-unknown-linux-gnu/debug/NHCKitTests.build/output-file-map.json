@@ -1,0 +1,17 @@
+{
+  "": {
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/master.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/MQTTPacketTests.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/MQTTPacketTests.swiftdeps"
+  },
+  "/home/user/niko-ios/NHCKit/Tests/NHCKitTests/ProtocolTests.swift": {
+    "dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests.d",
+    "object": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests.swift.o",
+    "swiftmodule": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests~partial.swiftmodule",
+    "swift-dependencies": "/home/user/niko-ios/.build/x86_64-unknown-linux-gnu/debug/NHCKitTests.build/ProtocolTests.swiftdeps"
+  }
+}
