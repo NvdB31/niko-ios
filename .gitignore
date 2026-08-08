@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+*.xcodeproj
+xcuserdata/
+DerivedData/
+Tools/simulator/certs/
+Tools/simulator/passwd
+.DS_Store

@@ -107,7 +107,7 @@ public actor NHCControllerSession {
         reconnectDelay = 1
         broadcast()
 
-        let stream = await session.messages!
+        let stream = await session.messages
         eventLoop = Task { [weak self] in
             for await message in stream {
                 await self?.handle(message)
@@ -272,7 +272,7 @@ public enum NHCQuickCommand {
         var lightsByID = Dictionary(uniqueKeysWithValues: knownLights.map { ($0.id, $0) })
         let pending = Set(changes.map(\.uuid))
 
-        let stream = await session.messages!
+        let stream = await session.messages
         let confirmed: Bool = await withTimeoutOrDefault(seconds: confirmationTimeout, default: false) {
             var remaining = pending
             for await message in stream where message.topic == NHCTopic.devicesEvt {

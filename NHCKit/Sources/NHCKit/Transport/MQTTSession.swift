@@ -68,9 +68,9 @@ public actor MQTTSession {
     private var nextPacketID: UInt16 = 1
     private var pingTask: Task<Void, Never>?
 
-    private var messageContinuation: AsyncStream<InboundMessage>.Continuation?
+    private let messageContinuation: AsyncStream<InboundMessage>.Continuation
     /// Stream of inbound PUBLISH messages. Finishes when the connection drops.
-    public private(set) var messages: AsyncStream<InboundMessage>!
+    public let messages: AsyncStream<InboundMessage>
 
     private var connackContinuation: CheckedContinuation<UInt8, Error>?
     private var subackContinuations: [UInt16: CheckedContinuation<Void, Error>] = [:]
@@ -80,9 +80,7 @@ public actor MQTTSession {
 
     public init(configuration: Configuration) {
         self.configuration = configuration
-        self.messages = AsyncStream { continuation in
-            self.messageContinuation = continuation
-        }
+        (self.messages, self.messageContinuation) = AsyncStream.makeStream(of: InboundMessage.self)
     }
 
     // MARK: Connect / disconnect
@@ -249,7 +247,7 @@ public actor MQTTSession {
             if qos > 0, let packetID {
                 Task { try? await self.send(.puback(packetID: packetID)) }
             }
-            messageContinuation?.yield(InboundMessage(topic: topic, payload: payload))
+            messageContinuation.yield(InboundMessage(topic: topic, payload: payload))
         case .pingresp, .pingreq, .puback, .connect, .subscribe, .disconnect:
             break
         }
@@ -281,7 +279,7 @@ public actor MQTTSession {
             }
             subackContinuations.removeAll()
         }
-        messageContinuation?.finish()
+        messageContinuation.finish()
     }
 
     // MARK: TLS
