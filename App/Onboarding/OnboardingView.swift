@@ -18,21 +18,25 @@ struct OnboardingView: View {
                         .foregroundStyle(.secondary)
                 }
 
-                Section("Controller") {
+                Section {
                     TextField("Host — e.g. Niko870A.local or 192.168.1.10", text: $host)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
                         .keyboardType(.URL)
+                } header: {
+                    Text("Controller")
                 } footer: {
                     Text("The controller's hostname is Niko followed by the last 4 characters of its MAC address (printed on the device), ending in .local.")
                 }
 
-                Section("Hobby API token") {
+                Section {
                     TextField("Paste your JWT token", text: $token, axis: .vertical)
                         .lineLimit(3...6)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
                         .font(.system(.footnote, design: .monospaced))
+                } header: {
+                    Text("Hobby API token")
                 } footer: {
                     Text("Get the token by enabling the Hobby API connected service in your mynikohomecontrol.niko.eu account. It stays on this device.")
                 }
