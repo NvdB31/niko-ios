@@ -17,6 +17,9 @@ settings:
     CODE_SIGN_STYLE: Automatic
     CURRENT_PROJECT_VERSION: 1
     MARKETING_VERSION: "0.1.0"
+    # Works around "Command AppIntentsSSUTraining failed" — flexible matching
+    # is only used for Siri App Shortcut phrases, which this app doesn't define.
+    APP_SHORTCUTS_ENABLE_FLEXIBLE_MATCHING: "NO"
 
 targets:
   NikoLights:
