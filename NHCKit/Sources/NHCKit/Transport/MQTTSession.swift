@@ -73,7 +73,9 @@ public actor MQTTSession {
     public let messages: AsyncStream<InboundMessage>
 
     private var connackContinuation: CheckedContinuation<UInt8, Error>?
+    private var pendingConnack: UInt8?
     private var subackContinuations: [UInt16: CheckedContinuation<Void, Error>] = [:]
+    private var pendingSubacks: [UInt16: [UInt8]] = [:]
 
     /// SHA-256 fingerprint of the server's leaf certificate, observed during the handshake.
     public private(set) var observedFingerprint: String?
@@ -96,33 +98,56 @@ public actor MQTTSession {
         )
         self.connection = connection
 
+        // The @Sendable timeout closure must not touch actor state directly;
+        // all the work happens in the actor-isolated handshake method.
         try await withTimeout(seconds: timeout) {
-            try await self.waitReady(connection)
-            self.startReceiving(on: connection)
-
-            try await self.send(.connect(
-                clientID: self.configuration.clientID,
-                username: self.configuration.username,
-                password: self.configuration.password,
-                keepAlive: self.configuration.keepAlive,
-                cleanSession: true
-            ))
-
-            let returnCode = try await withCheckedThrowingContinuation { continuation in
-                self.connackContinuation = continuation
-            }
-            guard returnCode == 0 else { throw MQTTSessionError.connectionRefused(returnCode) }
-
-            if !topics.isEmpty {
-                let id = self.claimPacketID()
-                try await self.send(.subscribe(packetID: id, topics: topics.map { ($0, 0) }))
-                try await withCheckedThrowingContinuation { (c: CheckedContinuation<Void, Error>) in
-                    self.subackContinuations[id] = c
-                }
-            }
+            try await self.performHandshake(on: connection, topics: topics)
         }
 
         startKeepAlive()
+    }
+
+    private func performHandshake(on connection: NWConnection, topics: [String]) async throws {
+        try await waitReady(connection)
+        startReceiving(on: connection)
+
+        try await send(.connect(
+            clientID: configuration.clientID,
+            username: configuration.username,
+            password: configuration.password,
+            keepAlive: configuration.keepAlive,
+            cleanSession: true
+        ))
+
+        let returnCode = try await awaitConnack()
+        guard returnCode == 0 else { throw MQTTSessionError.connectionRefused(returnCode) }
+
+        if !topics.isEmpty {
+            let id = claimPacketID()
+            try await send(.subscribe(packetID: id, topics: topics.map { ($0, 0) }))
+            try await awaitSuback(packetID: id)
+        }
+    }
+
+    /// Waits for CONNACK; tolerates it having arrived before we start waiting.
+    private func awaitConnack() async throws -> UInt8 {
+        if let buffered = pendingConnack {
+            pendingConnack = nil
+            return buffered
+        }
+        return try await withCheckedThrowingContinuation { continuation in
+            connackContinuation = continuation
+        }
+    }
+
+    private func awaitSuback(packetID: UInt16) async throws {
+        if let codes = pendingSubacks.removeValue(forKey: packetID) {
+            if codes.contains(0x80) { throw MQTTSessionError.subscribeFailed }
+            return
+        }
+        try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+            subackContinuations[packetID] = continuation
+        }
     }
 
     public func disconnect() async {
@@ -233,8 +258,12 @@ public actor MQTTSession {
     private func handle(_ packet: MQTTPacket) {
         switch packet {
         case let .connack(_, returnCode):
-            connackContinuation?.resume(returning: returnCode)
-            connackContinuation = nil
+            if let continuation = connackContinuation {
+                connackContinuation = nil
+                continuation.resume(returning: returnCode)
+            } else {
+                pendingConnack = returnCode
+            }
         case let .suback(packetID, returnCodes):
             if let continuation = subackContinuations.removeValue(forKey: packetID) {
                 if returnCodes.contains(0x80) {
@@ -242,6 +271,8 @@ public actor MQTTSession {
                 } else {
                     continuation.resume()
                 }
+            } else {
+                pendingSubacks[packetID] = returnCodes
             }
         case let .publish(topic, payload, packetID, qos, _, _):
             if qos > 0, let packetID {
@@ -271,6 +302,8 @@ public actor MQTTSession {
         connection?.cancel()
         connection = nil
         receiveBuffer.removeAll()
+        pendingConnack = nil
+        pendingSubacks.removeAll()
         if let error {
             connackContinuation?.resume(throwing: error)
             connackContinuation = nil

@@ -292,28 +292,34 @@ public enum NHCQuickCommand {
         })
         try await session.publishJSON(command, to: NHCTopic.devicesCmd)
 
-        var lightsByID = Dictionary(uniqueKeysWithValues: knownLights.map { ($0.id, $0) })
+        let lightsByID = Dictionary(uniqueKeysWithValues: knownLights.map { ($0.id, $0) })
         let pending = Set(changes.map(\.uuid))
 
+        // The @Sendable timeout closure works on its own copy and returns the
+        // final state, so no captured variable is mutated concurrently.
         let stream = await session.messages
-        let confirmed: Bool = await withTimeoutOrDefault(seconds: confirmationTimeout, default: false) {
+        let outcome: (lights: [String: NHCLight], confirmed: Bool) = await withTimeoutOrDefault(
+            seconds: confirmationTimeout,
+            default: (lightsByID, false)
+        ) {
+            var localLights = lightsByID
             var remaining = pending
             for await message in stream where message.topic == NHCTopic.devicesEvt {
                 guard let decoded = try? NHCCoding.decode(NHCDevicesMessage.self, from: message.payload),
                       decoded.method == NHCMethod.devicesStatus.rawValue else { continue }
                 for device in decoded.devices {
-                    if var light = lightsByID[device.uuid], let properties = device.properties {
+                    if var light = localLights[device.uuid], let properties = device.properties {
                         light.apply(properties: properties, online: device.online)
-                        lightsByID[device.uuid] = light
+                        localLights[device.uuid] = light
                     }
                     remaining.remove(device.uuid)
                 }
-                if remaining.isEmpty { return true }
+                if remaining.isEmpty { return (localLights, true) }
             }
-            return false
+            return (localLights, false)
         }
 
-        return Result(confirmed: confirmed, lights: Array(lightsByID.values))
+        return Result(confirmed: outcome.confirmed, lights: Array(outcome.lights.values))
     }
 }
 
