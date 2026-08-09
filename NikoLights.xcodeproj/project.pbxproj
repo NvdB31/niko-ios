@@ -1,0 +1,521 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1BCA48401D1DD8271F9D414B /* NikoLightsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3113D7ECF848FF3677EE81A3 /* NikoLightsApp.swift */; };
+		36594EDC9A9B6B540B1502EE /* LightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86736E8C88E60F73CB0BAEE6 /* LightsView.swift */; };
+		4695069B14C39D13C1933E58 /* NHCKit in Frameworks */ = {isa = PBXBuildFile; productRef = FA2603EC426460DBA60B9380 /* NHCKit */; };
+		48B91292ED3566DDF63998FB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 706826BFC740A4B35FCA7E24 /* OnboardingView.swift */; };
+		BE13C3333037663A7A4D53F2 /* NikoLightsWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B5DD0029A3FA308122E62A4B /* NikoLightsWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CAB80A390AC70FBCA2CAB602 /* LightsWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D5AC553FC7E1833743F6B1 /* LightsWidgets.swift */; };
+		CF9498A0211472622D963E84 /* LightEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6797CB5B44D34478E7615FB8 /* LightEntity.swift */; };
+		D495A65A7D09EAD6B71F56F8 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8770FBF029A8F49EFD116C80 /* Intents.swift */; };
+		DA575993F3BF148450D3DE54 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181AA7B80A4A95D7C7F5E591 /* AppModel.swift */; };
+		E3FD98765A627249910D11D5 /* NHCKit in Frameworks */ = {isa = PBXBuildFile; productRef = 25205FD144C39DC1742DA004 /* NHCKit */; };
+		FB3D9EBD4C9C018CBBA5A534 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76E6DC82F865B571FD7CE8AA /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7D8052D1AF198F636C642429 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A9D16D86951ED745B531E0E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 917B416A413DE05C9677606C;
+			remoteInfo = NikoLightsWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7FBAC858A4A9A37FF870B9AB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BE13C3333037663A7A4D53F2 /* NikoLightsWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		181AA7B80A4A95D7C7F5E591 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		21C5CF54A049AE3FE37E3E2A /* niko-ios */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "niko-ios"; path = .; sourceTree = SOURCE_ROOT; };
+		3113D7ECF848FF3677EE81A3 /* NikoLightsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NikoLightsApp.swift; sourceTree = "<group>"; };
+		4EFCE27A5DF1485B8C81DEF0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6797CB5B44D34478E7615FB8 /* LightEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightEntity.swift; sourceTree = "<group>"; };
+		706826BFC740A4B35FCA7E24 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		76E6DC82F865B571FD7CE8AA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		79DD9688965071C65025074A /* NikoLights.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NikoLights.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		86736E8C88E60F73CB0BAEE6 /* LightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightsView.swift; sourceTree = "<group>"; };
+		8770FBF029A8F49EFD116C80 /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
+		A9ED87DD91052DB224586C21 /* NikoLights.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NikoLights.entitlements; sourceTree = "<group>"; };
+		B5DD0029A3FA308122E62A4B /* NikoLightsWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NikoLightsWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8D5AC553FC7E1833743F6B1 /* LightsWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightsWidgets.swift; sourceTree = "<group>"; };
+		D6297465D4DBEDF42632BE0D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FF98751B45DF97A3669B66E9 /* NikoLightsWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NikoLightsWidgets.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		76715E21E73D902A334FF025 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3FD98765A627249910D11D5 /* NHCKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBC851D4A638C5C14619C44B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4695069B14C39D13C1933E58 /* NHCKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D4EF3F41D6BFD73CE1C61CA /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				76E6DC82F865B571FD7CE8AA /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3FB4B8F30F201018BAC2975F /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				D6297465D4DBEDF42632BE0D /* Info.plist */,
+				8770FBF029A8F49EFD116C80 /* Intents.swift */,
+				6797CB5B44D34478E7615FB8 /* LightEntity.swift */,
+				B8D5AC553FC7E1833743F6B1 /* LightsWidgets.swift */,
+				FF98751B45DF97A3669B66E9 /* NikoLightsWidgets.entitlements */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		6285204F343F4119949DF612 = {
+			isa = PBXGroup;
+			children = (
+				C5D2AFDEB55EF8A33BBA1A21 /* App */,
+				CE75B2F63D07E4A99C9445BE /* Packages */,
+				3FB4B8F30F201018BAC2975F /* Widgets */,
+				FA2E0C3D6FC270856CC48E5C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8482FD90E63BA355B5610846 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				706826BFC740A4B35FCA7E24 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A2B1B745E7F65A8ACAA63564 /* Lights */ = {
+			isa = PBXGroup;
+			children = (
+				86736E8C88E60F73CB0BAEE6 /* LightsView.swift */,
+			);
+			path = Lights;
+			sourceTree = "<group>";
+		};
+		C5D2AFDEB55EF8A33BBA1A21 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				181AA7B80A4A95D7C7F5E591 /* AppModel.swift */,
+				4EFCE27A5DF1485B8C81DEF0 /* Info.plist */,
+				A9ED87DD91052DB224586C21 /* NikoLights.entitlements */,
+				3113D7ECF848FF3677EE81A3 /* NikoLightsApp.swift */,
+				A2B1B745E7F65A8ACAA63564 /* Lights */,
+				8482FD90E63BA355B5610846 /* Onboarding */,
+				1D4EF3F41D6BFD73CE1C61CA /* Settings */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CE75B2F63D07E4A99C9445BE /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				21C5CF54A049AE3FE37E3E2A /* niko-ios */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		FA2E0C3D6FC270856CC48E5C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				79DD9688965071C65025074A /* NikoLights.app */,
+				B5DD0029A3FA308122E62A4B /* NikoLightsWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		917B416A413DE05C9677606C /* NikoLightsWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C69463A17C5F9D3BE645A25 /* Build configuration list for PBXNativeTarget "NikoLightsWidgets" */;
+			buildPhases = (
+				2E55FD708370D1A51B97602F /* Sources */,
+				76715E21E73D902A334FF025 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NikoLightsWidgets;
+			packageProductDependencies = (
+				25205FD144C39DC1742DA004 /* NHCKit */,
+			);
+			productName = NikoLightsWidgets;
+			productReference = B5DD0029A3FA308122E62A4B /* NikoLightsWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AC61333E5A17BAD754AC94C8 /* NikoLights */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7EE67FB5AE0445584668FF9D /* Build configuration list for PBXNativeTarget "NikoLights" */;
+			buildPhases = (
+				010C76C894072C5446AD4AF8 /* Sources */,
+				EBC851D4A638C5C14619C44B /* Frameworks */,
+				7FBAC858A4A9A37FF870B9AB /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09720E0F2B6A7AE348460FBA /* PBXTargetDependency */,
+			);
+			name = NikoLights;
+			packageProductDependencies = (
+				FA2603EC426460DBA60B9380 /* NHCKit */,
+			);
+			productName = NikoLights;
+			productReference = 79DD9688965071C65025074A /* NikoLights.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A9D16D86951ED745B531E0E6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					917B416A413DE05C9677606C = {
+						ProvisioningStyle = Automatic;
+					};
+					AC61333E5A17BAD754AC94C8 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7CCC8DD5D8FAA8081E43FC23 /* Build configuration list for PBXProject "NikoLights" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6285204F343F4119949DF612;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B079273346173C5721D63402 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FA2E0C3D6FC270856CC48E5C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC61333E5A17BAD754AC94C8 /* NikoLights */,
+				917B416A413DE05C9677606C /* NikoLightsWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		010C76C894072C5446AD4AF8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA575993F3BF148450D3DE54 /* AppModel.swift in Sources */,
+				36594EDC9A9B6B540B1502EE /* LightsView.swift in Sources */,
+				1BCA48401D1DD8271F9D414B /* NikoLightsApp.swift in Sources */,
+				48B91292ED3566DDF63998FB /* OnboardingView.swift in Sources */,
+				FB3D9EBD4C9C018CBBA5A534 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E55FD708370D1A51B97602F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D495A65A7D09EAD6B71F56F8 /* Intents.swift in Sources */,
+				CF9498A0211472622D963E84 /* LightEntity.swift in Sources */,
+				CAB80A390AC70FBCA2CAB602 /* LightsWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09720E0F2B6A7AE348460FBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 917B416A413DE05C9677606C /* NikoLightsWidgets */;
+			targetProxy = 7D8052D1AF198F636C642429 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		30D035E02CE55700BC921EEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/NikoLightsWidgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nvdb.nikolights.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5979A60C19FA16BD0F55ECF8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/NikoLightsWidgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nvdb.nikolights.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9FC19767AFCEF567F9920509 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/NikoLights.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nvdb.nikolights;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CF809E7C980C1B1CEBD8C783 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		E5929D735C38137D8FFC12B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		FE02DFC3843A3C4B5B5CF911 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/NikoLights.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nvdb.nikolights;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6C69463A17C5F9D3BE645A25 /* Build configuration list for PBXNativeTarget "NikoLightsWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30D035E02CE55700BC921EEC /* Debug */,
+				5979A60C19FA16BD0F55ECF8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7CCC8DD5D8FAA8081E43FC23 /* Build configuration list for PBXProject "NikoLights" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF809E7C980C1B1CEBD8C783 /* Debug */,
+				E5929D735C38137D8FFC12B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7EE67FB5AE0445584668FF9D /* Build configuration list for PBXNativeTarget "NikoLights" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE02DFC3843A3C4B5B5CF911 /* Debug */,
+				9FC19767AFCEF567F9920509 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B079273346173C5721D63402 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		25205FD144C39DC1742DA004 /* NHCKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NHCKit;
+		};
+		FA2603EC426460DBA60B9380 /* NHCKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NHCKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A9D16D86951ED745B531E0E6 /* Project object */;
+}

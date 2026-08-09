@@ -19,13 +19,14 @@ See [PLAN.md](PLAN.md) for the research notes and full design.
 
 ## Building
 
-There is no checked-in `.xcodeproj`; generate it:
+The Xcode project is checked in — just open it:
 
 ```sh
-brew install xcodegen
-xcodegen generate
 open NikoLights.xcodeproj
 ```
+
+(If you change `project.yml` — targets, files outside the existing folders, settings —
+regenerate with `brew install xcodegen && xcodegen generate`.)
 
 Then in Xcode, with your own team selected for signing:
 
