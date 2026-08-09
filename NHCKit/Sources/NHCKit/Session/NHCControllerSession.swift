@@ -146,11 +146,34 @@ public actor NHCControllerSession {
 
     /// Publishes `devices.list` and waits until the response has been applied.
     private func requestDeviceList(session: MQTTSession, timeout: TimeInterval = 10) async throws {
-        async let response: Void = withCheckedThrowingContinuation { continuation in
-            self.listContinuation = continuation
+        do {
+            try await withTimeout(seconds: timeout) {
+                try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+                    Task {
+                        await self.registerListContinuation(continuation)
+                        do {
+                            try await session.publishJSON(NHCListCommand(), to: NHCTopic.devicesCmd)
+                        } catch {
+                            await self.failListRequest(with: error)
+                        }
+                    }
+                }
+            }
+        } catch {
+            // Resume any still-pending continuation so it can't leak on timeout.
+            failListRequest(with: error)
+            throw error
         }
-        try await session.publishJSON(NHCListCommand(), to: NHCTopic.devicesCmd)
-        try await withTimeout(seconds: timeout) { try await response }
+    }
+
+    private func registerListContinuation(_ continuation: CheckedContinuation<Void, Error>) {
+        listContinuation?.resume(throwing: MQTTSessionError.disconnected)
+        listContinuation = continuation
+    }
+
+    private func failListRequest(with error: Error) {
+        listContinuation?.resume(throwing: error)
+        listContinuation = nil
     }
 
     // MARK: Control
