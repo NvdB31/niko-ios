@@ -324,7 +324,7 @@ public enum NHCQuickCommand {
 }
 
 /// Like `withTimeout`, but resolves to a default value instead of throwing.
-func withTimeoutOrDefault<T: Sendable>(
+public func withTimeoutOrDefault<T: Sendable>(
     seconds: TimeInterval,
     default defaultValue: T,
     operation: @escaping @Sendable () async -> T
